@@ -6,15 +6,15 @@
 
 **Audit two CSVs. Trace repeated matches. Export the evidence.**
 
-[**Try the +30% demo**](https://junghwan0516.github.io/joinscope/) · [한국어](README.ko.md) · [How joins are counted](docs/semantics.md)
+[**Try the +30% demo**](https://junghwan0516.github.io/joinscope/) · [한국어](README.ko.md) · [Download v0.1.0](https://github.com/Junghwan0516/joinscope/releases/tag/v0.1.0) · [How joins are counted](docs/semantics.md)
 
 Browser-local · No runtime dependencies · Exact decimal sums · MIT
 
 </div>
 
-[![Illustrated JoinScope sample: a 1,000 order total becomes 1,300 because a customer key matches twice](docs/demo.png)](https://junghwan0516.github.io/joinscope/)
+[![Actual JoinScope walkthrough: LEFT JOIN total 1,300, duplicate source rows, INNER JOIN total 1,200 and investigation SQL](docs/demo.gif)](https://junghwan0516.github.io/joinscope/)
 
-*Illustrated sample audit using the bundled fictional orders and customers. Open the demo to inspect the actual computed rows.*
+*Actual screenshots from the public demo, assembled into a short walkthrough. The bundled orders and customers are fictional. [Static overview](docs/demo.png) · [Capture details](docs/demo-capture.md).*
 
 ## The query ran. The total is still wrong.
 

@@ -4,7 +4,9 @@
 
 [데모 실행](https://junghwan0516.github.io/joinscope/) · [English](README.md)
 
-![가상 주문 데이터의 JOIN 전후 합계와 중복 키 설명](docs/demo.png)
+![공개 데모의 실제 화면: LEFT JOIN 1,300, 원본 행, INNER JOIN 1,200, SQL](docs/demo.gif)
+
+공개 데모를 직접 조작해 촬영한 실제 화면입니다. 예제 데이터는 가상이며, 캡처 위에 단계별 설명을 붙였습니다. [정적 개요](docs/demo.png) · [v0.1.0 다운로드](https://github.com/Junghwan0516/joinscope/releases/tag/v0.1.0)
 
 ## 어떤 문제를 해결하나요?
 
