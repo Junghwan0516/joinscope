@@ -1,0 +1,9 @@
+{
+  "name": "joinscope",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trace the rows behind a changed JOIN total. Browser-local, exact decimal sums, portable evidence.",
+  "scripts": {"test": "node --test tests/*.test.cjs", "dev": "node dev.cjs"},
+  "license": "MIT",
+  "engines": {"node": ">=20"}
+}
